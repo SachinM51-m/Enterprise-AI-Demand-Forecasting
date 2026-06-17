@@ -1,0 +1,31 @@
+{
+    "type_mapping": {
+        "A": 3,
+        "B": 2,
+        "C": 1
+    },
+    "features_list": [
+        "Store",
+        "Dept",
+        "Size",
+        "IsHoliday",
+        "Temperature",
+        "Fuel_Price",
+        "MarkDown1",
+        "MarkDown2",
+        "MarkDown3",
+        "MarkDown4",
+        "MarkDown5",
+        "CPI",
+        "Unemployment",
+        "Year",
+        "Month",
+        "Week",
+        "Day",
+        "DayOfWeek",
+        "Type_Encoded",
+        "Weekly_Sales_lag_52",
+        "Weekly_Sales_lag_53",
+        "Weekly_Sales_lag_52_rolling_mean_4"
+    ]
+}
